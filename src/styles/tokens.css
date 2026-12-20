@@ -1,0 +1,119 @@
+/* ============================================================================
+   DESIGN TOKENS — Dark default + accessible Light mode
+   ============================================================================ */
+
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --bg: #0b0f17;
+  --bg-elevated: #0f1522;
+  --surface: #131b2b;
+  --surface-hover: #182236;
+  --surface-glass: rgba(11, 15, 23, 0.78);
+
+  /* Borders */
+  --border: rgba(148, 163, 184, 0.16);
+  --border-strong: rgba(148, 163, 184, 0.3);
+  --border-accent: rgba(45, 212, 191, 0.42);
+
+  /* Text */
+  --text: #e6edf7;
+  --text-secondary: #a8b6cc;
+  --text-muted: #7c8da6;
+
+  /* Brand Accent (teal-cyan developer aesthetic) */
+  --accent: #2dd4bf;
+  --accent-strong: #14b8a6;
+  --accent-secondary: #38bdf8;
+  --accent-soft: rgba(45, 212, 191, 0.12);
+  --accent-soft-hover: rgba(45, 212, 191, 0.2);
+  --accent-contrast: #06211e;
+
+  /* Status */
+  --success: #34d399;
+  --success-soft: rgba(52, 211, 153, 0.14);
+  --warning: #fbbf24;
+  --warning-soft: rgba(251, 191, 36, 0.12);
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.14);
+
+  /* Decorative grid */
+  --dot-color: rgba(148, 163, 184, 0.14);
+  --glow-primary: rgba(45, 212, 191, 0.14);
+  --glow-secondary: rgba(56, 189, 248, 0.1);
+
+  /* Shadows */
+  --shadow-sm: 0 4px 14px rgba(2, 6, 23, 0.35);
+  --shadow-md: 0 12px 32px rgba(2, 6, 23, 0.48);
+  --shadow-lg: 0 24px 64px rgba(2, 6, 23, 0.6);
+  --shadow-glow: 0 0 0 1px rgba(45, 212, 191, 0.25), 0 12px 32px rgba(20, 184, 166, 0.15);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+
+  --bg: #f8fafc;
+  --bg-elevated: #f1f5f9;
+  --surface: #ffffff;
+  --surface-hover: #f8fafc;
+  --surface-glass: rgba(248, 250, 252, 0.84);
+
+  --border: rgba(15, 23, 42, 0.11);
+  --border-strong: rgba(15, 23, 42, 0.22);
+  --border-accent: rgba(13, 148, 136, 0.42);
+
+  --text: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+
+  --accent: #0f766e;
+  --accent-strong: #0d9488;
+  --accent-secondary: #0284c7;
+  --accent-soft: rgba(13, 148, 136, 0.1);
+  --accent-soft-hover: rgba(13, 148, 136, 0.18);
+  --accent-contrast: #ffffff;
+
+  --success: #059669;
+  --success-soft: rgba(5, 150, 105, 0.1);
+  --warning: #b45309;
+  --warning-soft: rgba(217, 119, 6, 0.1);
+  --danger: #dc2626;
+  --danger-soft: rgba(220, 38, 38, 0.1);
+
+  --dot-color: rgba(15, 23, 42, 0.1);
+  --glow-primary: rgba(13, 148, 136, 0.09);
+  --glow-secondary: rgba(2, 132, 199, 0.07);
+
+  --shadow-sm: 0 2px 10px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 20px 50px rgba(15, 23, 42, 0.12);
+  --shadow-glow: 0 0 0 1px rgba(13, 148, 136, 0.25), 0 12px 28px rgba(13, 148, 136, 0.12);
+}
+
+:root {
+  /* Typography */
+  --font-display: 'Space Grotesk', 'Noto Sans Ethiopic', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: 'Inter', 'Noto Sans Ethiopic', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --container-max: 1160px;
+  --container-pad: clamp(1.1rem, 4vw, 2rem);
+  --header-height: 72px;
+  --section-space: clamp(4.5rem, 8vw, 6.75rem);
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-out);
+  --transition-base: 260ms var(--ease-out);
+  --transition-slow: 520ms var(--ease-out);
+}

@@ -1,0 +1,17 @@
+{
+  "name": "mengstu-birhan-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Personal software developer portfolio for Mengstu Birhan",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
