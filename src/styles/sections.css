@@ -652,6 +652,16 @@
   color: var(--text);
 }
 
+.project-media-action {
+  display: flex;
+  padding: 0.9rem 1.35rem 0;
+}
+
+.project-media-action .btn {
+  width: 100%;
+  min-height: 40px;
+}
+
 .project-body {
   flex: 1;
   display: flex;
@@ -1069,6 +1079,14 @@
     width: min(100%, 250px);
     padding: 8px;
     margin-bottom: 0;
+  }
+
+  .project-media-action {
+    padding: 0.85rem 1.15rem 0;
+  }
+
+  .project-media-action .btn {
+    min-height: 44px;
   }
 
   .project-body {

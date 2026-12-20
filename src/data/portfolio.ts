@@ -46,6 +46,8 @@ export interface ProjectItem {
   githubUrl: string;
   /** Optional. The Live Demo button renders only when this URL is provided. */
   liveUrl: string;
+  /** Optional. When true, displays the Live Demo button directly below the screenshot image. */
+  liveDemoBelowImage?: boolean;
 }
 
 export interface SocialLink {
@@ -202,7 +204,8 @@ export const portfolioData = {
       screenshot: './images/projects/expense-tracker.jpg',
       screenshotFit: 'portrait',
       githubUrl: '',
-      liveUrl: '',
+      liveUrl: 'https://mengstu-birhan.netlify.app/',
+      liveDemoBelowImage: true,
     },
     {
       id: 'national-id-system',

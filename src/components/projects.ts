@@ -89,10 +89,18 @@ function renderProjectCard(
       </a>`
     : '';
 
+  const showLiveBelowImage = Boolean(project.liveDemoBelowImage && liveBtn);
+  const mediaActionHtml = showLiveBelowImage
+    ? `<div class="project-media-action">
+        ${liveBtn}
+      </div>`
+    : '';
+
+  const footerLiveBtn = showLiveBelowImage ? '' : liveBtn;
   const actionsHtml =
-    githubBtn || liveBtn
+    githubBtn || footerLiveBtn
       ? `<div class="project-actions">
-          ${liveBtn}
+          ${footerLiveBtn}
           ${githubBtn}
         </div>`
       : '';
@@ -109,6 +117,8 @@ function renderProjectCard(
         ${mediaHtml}
         <span class="project-category-chip">${escapeHtml(categoryLabel)}</span>
       </div>
+
+      ${mediaActionHtml}
 
       <div class="project-body">
         <h3 class="project-title">${escapeHtml(copy.title)}</h3>
