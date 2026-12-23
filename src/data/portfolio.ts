@@ -96,9 +96,9 @@ export const portfolioData = {
       'I am Mengstu Birhan, a fourth-year Computer Science student passionate about software development and technology. I enjoy creating mobile applications and web applications that solve real-world problems. I have developed several projects using Flutter, Dart, Firebase, Node.js, Express, PostgreSQL, and TypeScript. I am continuously improving my programming skills and working toward becoming a professional software developer.',
     ],
     /**
-     * Portrait image stored at `public/images/profile.png`.
+     * Portrait image stored at `public/images/profile-photo.webp`.
      */
-    profileImage: './images/profile.png',
+    profileImage: './images/profile-photo.webp',
     profileImageAlt: 'Mengstu Birhan',
   },
 

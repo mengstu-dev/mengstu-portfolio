@@ -43,7 +43,6 @@ export interface Translations {
     portraitAlt: string;
     portraitPlaceholderAria: string;
     portraitPlaceholderNote: string;
-    floatingChip: string;
     cvPlaceholderAction: string;
     cvPlaceholderNote: string;
   };
@@ -206,8 +205,7 @@ export const translations: Record<Language, Translations> = {
       placeholderTitle: (name) => `${name} — placeholder (update in src/data/portfolio.ts)`,
       portraitAlt: 'Mengstu Birhan',
       portraitPlaceholderAria: 'Profile photo placeholder for Mengstu Birhan',
-      portraitPlaceholderNote: 'Add your photo at public/images/profile.png',
-      floatingChip: 'Flutter • Node.js • PostgreSQL',
+      portraitPlaceholderNote: 'Add your photo at public/images/profile-photo.webp',
       cvPlaceholderAction: 'CV file',
       cvPlaceholderNote:
         'Add your PDF at public/cv/Mengstu-Birhan-CV.pdf and set cv.filePath in src/data/portfolio.ts.',
@@ -428,8 +426,7 @@ export const translations: Record<Language, Translations> = {
       placeholderTitle: (name) => `${name} — ጊዜያዊ አድራሻ (በsrc/data/portfolio.ts ያስተካክሉ)`,
       portraitAlt: 'መንግስቱ ብርሃን',
       portraitPlaceholderAria: 'የመንግስቱ ብርሃን ፎቶ ቦታ',
-      portraitPlaceholderNote: 'ፎቶዎን በpublic/images/profile.png ያስቀምጡ',
-      floatingChip: 'Flutter • Node.js • PostgreSQL',
+      portraitPlaceholderNote: 'ፎቶዎን በpublic/images/profile-photo.webp ያስቀምጡ',
       cvPlaceholderAction: 'የሲቪ ፋይል',
       cvPlaceholderNote:
         'ሲቪዎን በpublic/cv/Mengstu-Birhan-CV.pdf ያስቀምጡ እና በsrc/data/portfolio.ts ውስጥ cv.filePath ያዘምኑ።',

@@ -111,10 +111,6 @@ export function renderHero(lang: Language): string {
             <div class="portrait-inner">
               ${portraitContent}
             </div>
-            <div class="portrait-floating-chip">
-              ${uiIcons.code}
-              <span>${escapeHtml(t.hero.floatingChip)}</span>
-            </div>
           </div>
         </div>
       </div>

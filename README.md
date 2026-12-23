@@ -32,7 +32,7 @@ npm run preview     # Preview the production build locally
 
 Edit **`src/data/portfolio.ts`** to customize:
 
-1. **Profile photo**: Stored in `public/images/profile.png` (wired as `personal.profileImage = './images/profile.png'`).
+1. **Profile photo**: Stored in `public/images/profile-photo.webp` (wired as `personal.profileImage = './images/profile-photo.webp'`).
 2. **CV PDF**: Put your CV in `public/cv/Mengstu-Birhan-CV.pdf` and set `cv.filePath = './cv/Mengstu-Birhan-CV.pdf'`.
 3. **Project screenshots**: Put real images in `public/images/projects/` and set each project's `screenshot` path.
 4. **Repository & Live Demo URLs**: Set `githubUrl` (and optional `liveUrl`) for each project. The **Live Demo** button automatically appears only when `liveUrl` is set.
