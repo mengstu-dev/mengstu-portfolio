@@ -277,9 +277,9 @@ export const translations: Record<Language, Translations> = {
             'A language school website with information about the school, courses, teachers, branches, gallery, online classes, and contact information.',
         },
         'ai-english-learning-app': {
-          title: 'AI English Learning App',
+          title: 'AI English Tutor',
           description:
-            'An AI-powered English learning application that helps users improve their English through conversation practice, personalized learning plans, vocabulary, pronunciation practice, and progress tracking.',
+            'An AI-powered English learning application that helps users improve their English through interactive AI-assisted learning.',
         },
         superplatform: {
           title: 'SuperPlatform',
@@ -497,9 +497,9 @@ export const translations: Record<Language, Translations> = {
             'ስለ ትምህርት ቤቱ፣ ኮርሶች፣ መምህራን፣ ቅርንጫፎች፣ ጋለሪ፣ የመስመር ላይ ትምህርቶች እና የመገናኛ መረጃዎችን የሚያቀርብ የቋንቋ ትምህርት ቤት ድህረ-ገጽ።',
         },
         'ai-english-learning-app': {
-          title: 'የኤአይ እንግሊዝኛ መማሪያ መተግበሪያ',
+          title: 'AI English Tutor',
           description:
-            'በውይይት ልምምድ፣ በግል የትምህርት እቅዶች፣ በቃላት፣ በአጠራር ልምምድ እና በእድገት ክትትል ተጠቃሚዎች እንግሊዝኛቸውን እንዲያሻሽሉ የሚረዳ በኤአይ የተደገፈ መተግበሪያ።',
+            'ተጠቃሚዎች በኤአይ የተደገፈ በይነተገናኝ ትምህርት አማካኝነት እንግሊዝኛቸውን እንዲያሻሽሉ የሚረዳ መተግበሪያ።',
         },
         superplatform: {
           title: 'ሱፐርፕላትፎርም (SuperPlatform)',

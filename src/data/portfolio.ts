@@ -9,7 +9,8 @@ export type SkillIconName =
   | 'html'
   | 'css'
   | 'javascript'
-  | 'typescript';
+  | 'typescript'
+  | 'gemini';
 
 export type SocialPlatformId = 'github' | 'linkedin' | 'telegram' | 'whatsapp' | 'imo';
 
@@ -169,16 +170,16 @@ export const portfolioData = {
     },
     {
       id: 'ai-english-learning-app',
-      title: 'AI English Learning App',
+      title: 'AI English Tutor',
       category: 'Mobile Application',
       description:
-        'An AI-powered English learning application that helps users improve their English through conversation practice, personalized learning plans, vocabulary, pronunciation practice, and progress tracking.',
-      technologies: ['dart', 'flutter'],
-      technologyLabels: ['Dart', 'Flutter'],
+        'An AI-powered English learning application that helps users improve their English through interactive AI-assisted learning.',
+      technologies: ['flutter', 'dart', 'firebase', 'gemini'],
+      technologyLabels: ['Flutter', 'Dart', 'Firebase', 'Google Gemini AI'],
       screenshot: './images/projects/ai-english-tutor.jpg',
       screenshotFit: 'portrait',
-      githubUrl: '',
-      liveUrl: '',
+      githubUrl: 'https://github.com/mengstu-dev/ai_english_learning_app',
+      liveUrl: 'https://ai-english-learning-app-p7su.netlify.app',
     },
     {
       id: 'superplatform',
